@@ -1,0 +1,7 @@
+{
+  "name": "AI Virtual Stylist",
+  "description": "An AI-powered virtual stylist that recommends outfits, provides styling and health tips, and lets you visualize your new look with a virtual try-on feature based on a photo you provide.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
